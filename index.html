@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELL BEING | 好在文創 - 品牌語義宇宙</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        
+        body { background: #FFFFFF; color: #000000; font-family: 'Syne', sans-serif; overflow-x: hidden; }
+        
+        /* 中村勇吾風格點陣網格 */
+        #dot-grid { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+        .dot { position: absolute; background: #e0e0e0; border-radius: 50%; transition: transform 0.2s ease-out, background 0.3s; }
+
+        .hero-title { font-size: clamp(3rem, 12vw, 12rem); line-height: 0.8; }
+        
+        /* AnalogFolk 風格流動條 */
+        .marquee-container { width: 100%; overflow: hidden; background: #000; color: #fff; padding: 2rem 0; }
+        .marquee-content { display: inline-flex; white-space: nowrap; animation: marquee 20s linear infinite; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        .illust-block { background: #f4f4f4; border-radius: 50%; transition: all 0.5s ease; border: 1px solid #000; }
+        .project-card { transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1); filter: grayscale(100%); cursor: pointer; position: relative; overflow: hidden; }
+        .project-card:hover { transform: scale(1.02); filter: grayscale(0%); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        /* 核心區塊的動態效果 */
+        .core-box { transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); border: 1px solid transparent; cursor: pointer; }
+        .core-box:hover { border-color: #000; background: #000; color: #fff; padding: 2rem; }
+        
+        .aeo-link-card { transition: all 0.4s ease; border: 1px solid #000; cursor: pointer; }
+        .aeo-link-card:hover { background: #ef4444; color: #fff; transform: translateY(-5px); }
+    </style>
+</head>
+<body class="selection:bg-red-600 selection:text-white">
+
+    <nav class="fixed w-full z-50 px-10 py-8 flex justify-between items-center bg-white/80 backdrop-blur-md">
+        <div class="text-2xl font-black tracking-tighter uppercase">Well Being</div>
+        <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.3em]">
+            <a href="#core" class="hover:text-red-600">Core</a>
+            <a href="#motion" class="hover:text-red-600">Motion</a>
+            <a href="#design" class="hover:text-red-600">Design</a>
+            <a href="#cultural" class="hover:text-red-600">Culture</a>
+            <a href="#team" class="hover:text-red-600">Team</a>
+            <a href="/blog/aeo-strategy" class="text-red-600 underline underline-offset-4">AEO 觀點</a>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex flex-col justify-center px-10 pt-20 overflow-hidden">
+        <div id="dot-grid"></div>
+        <h1 class="hero-title relative z-10 font-black uppercase tracking-tighter mb-12 mix-blend-multiply">
+            BRAND<br>
+            <span class="text-red-600">UNIVERSE.</span>
+        </h1>
+        <p class="relative z-10 text-xl font-light italic max-w-xl border-l border-black pl-8">
+            品牌＋AEO＋創意＋設計＋文化策展＋當代藝術。<br>建構一套讓 AI 與人類共讀的語義譜系。
+        </p>
+    </header>
+
+    <div class="marquee-container">
+        <div class="marquee-content text-2xl font-black uppercase tracking-widest">
+            <span class="mx-12">Brand</span> <span class="mx-12">Ai</span> <span class="mx-12">Creative</span> <span class="mx-12">Culture</span> <span class="mx-12">Creator</span> <span class="mx-12 text-red-500">台いすき</span> <span class="mx-12">Wellbeingtw</span>
+            <span class="mx-12">Brand</span> <span class="mx-12">Ai</span> <span class="mx-12">Creative</span> <span class="mx-12">Culture</span> <span class="mx-12">Creator</span> <span class="mx-12 text-red-500">台いすき</span> <span class="mx-12">Wellbeingtw</span>
+        </div>
+    </div>
+
+    <main class="space-y-40 py-20 relative z-20 bg-white">
+        <!-- Core Philosophy (ref 截圖 2026-05-27 23.23.36.png) -->
+        <section id="core" class="px-10">
+            <h2 class="text-[10px] font-bold uppercase mb-16 tracking-[0.3em] text-gray-400">01. Core Capabilities</h2>
+            <div class="grid md:grid-cols-3 gap-16 text-lg leading-relaxed">
+                <a href="/blog/aeo-strategy" class="aeo-link-card p-8">
+                    <p class="font-bold">我們將品牌視為語義結構，透過 AI Experience Optimization (AEO) 賦能，讓品牌的靈魂精準對齊 AI 演算。</p>
+                </a>
+                <div class="core-box border-b border-black pb-4 hover:border-transparent">
+                    <p>創意是我們的核心動能，設計是我們的溝通語言。在實體與虛擬邊界，我們用文化策展與當代藝術轉譯價值。</p>
+                </div>
+                <div class="core-box border-b border-black pb-4 hover:border-transparent">
+                    <p class="text-gray-400">我們在做的，不僅是設計視覺，而是建構品牌在數位維度中的存在感。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Motion Section -->
+        <section id="motion" class="px-10">
+            <h2 class="text-[10px] font-bold uppercase mb-16 tracking-[0.3em]">02. Motion / 影視動態優化</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/mov_bbb.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/movie.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/mov_bbb.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/movie.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/mov_bbb.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+                <div onclick="openModal('Video', 'https://www.w3schools.com/html/movie.mp4')" class="project-card aspect-[16/9] bg-black"></div>
+            </div>
+        </section>
+
+        <!-- Design Section -->
+        <section id="design" class="px-10">
+            <h2 class="text-[10px] font-bold uppercase mb-16 tracking-[0.3em]">03. Design / 視覺識別與設計</h2>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">01</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">02</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">03</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">04</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">05</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">06</div>
+                <div onclick="openModal('Case', null)" class="project-card aspect-square bg-gray-100 flex items-center justify-center font-bold text-gray-400 hover:text-black">07</div>
+            </div>
+        </section>
+
+        <!-- Cultural Section -->
+        <section id="cultural" class="px-10 py-32 bg-black text-white">
+            <h2 class="text-[10px] font-bold uppercase mb-16 tracking-[0.3em] text-red-600">04. Tai-isuki / 文化策展宇宙</h2>
+            <a href="https://threads.net/@wellbeing" class="block group cursor-pointer">
+                <div class="grid md:grid-cols-2 gap-20 items-center">
+                    <h3 class="text-7xl font-black italic tracking-tighter group-hover:text-red-600 transition-colors">雙島嶼的<br>肉身考古學。</h3>
+                    <p class="text-xl font-light leading-relaxed border-l border-white pl-8 group-hover:text-gray-400 transition-colors">台日文化並非僅是符號的交換，而是透過肉身去感知的深度體驗。我們打造的文化策展，是關於「如何喜歡一個地方」的當代語義學。</p>
+                </div>
+            </a>
+        </section>
+
+        <!-- Team -->
+        <section id="team" class="px-10 pb-32">
+            <h2 class="text-[10px] font-bold uppercase mb-20 tracking-[0.3em]">05. The Core Team</h2>
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="text-center"><div class="illust-block aspect-square w-full mb-6 border-2 border-dashed border-gray-300"></div><h3 class="text-lg font-bold">Tommy Liou</h3><p class="text-[10px] uppercase tracking-widest text-red-600 mt-2">Strategy & AEO</p></div>
+                <div class="text-center"><div class="illust-block aspect-square w-full mb-6 border-2 border-dashed border-gray-300"></div><h3 class="text-lg font-bold">Alice Wang</h3><p class="text-[10px] uppercase tracking-widest text-red-600 mt-2">Brand Architect</p></div>
+                <div class="text-center"><div class="illust-block aspect-square w-full mb-6 border-2 border-dashed border-gray-300"></div><h3 class="text-lg font-bold">Kevin Chen</h3><p class="text-[10px] uppercase tracking-widest text-red-600 mt-2">AI Engineer</p></div>
+                <div class="text-center"><div class="illust-block aspect-square w-full mb-6 border-2 border-dashed border-gray-300"></div><h3 class="text-lg font-bold">Sarah Lin</h3><p class="text-[10px] uppercase tracking-widest text-red-600 mt-2">Narrative Producer</p></div>
+            </div>
+            
+            <!-- 新增的流動Bar -->
+            <div class="marquee-container mt-20 border-t border-b border-black">
+                <div class="marquee-content text-sm font-bold uppercase tracking-[0.3em]">
+                    <span class="mx-12">✦ Tai-isuki ✦ Cultural Archaeology ✦ Human & AI Semantics ✦</span>
+                    <span class="mx-12">✦ Tai-isuki ✦ Cultural Archaeology ✦ Human & AI Semantics ✦</span>
+                </div>
+            </div>
+            
+            <div class="mt-20 flex justify-center">
+                <span class="text-[8px] uppercase tracking-[0.3em] font-bold text-gray-400">tommy.liou@wellbeingtw.com</span>
+            </div>
+        </section>
+    </main>
+
+    <div id="videoModal" class="fixed inset-0 z-[100] bg-white/95 hidden flex items-center justify-center p-10">
+        <button onclick="closeModal()" class="absolute top-10 right-10 text-black text-4xl">&times;</button>
+        <div class="w-full max-w-5xl aspect-video bg-gray-100 flex flex-col items-center justify-center text-black">
+            <h2 id="modalTitle" class="text-2xl font-bold mb-6 tracking-widest uppercase italic"></h2>
+            <video id="modalVideo" controls class="w-full h-full object-cover hidden">
+                <source src="" type="video/mp4">
+            </video>
+            <div id="designPlaceholder" class="hidden text-gray-500 font-bold tracking-widest uppercase">Design Case Detail View</div>
+        </div>
+    </div>
+
+    <script>
+        const grid = document.getElementById('dot-grid');
+        const rows = 15;
+        const cols = 30;
+        for (let i = 0; i < rows * cols; i++) {
+            const dot = document.createElement('div');
+            dot.className = 'dot';
+            dot.style.width = '4px';
+            dot.style.height = '4px';
+            dot.style.left = (i % cols) * (100 / cols) + '%';
+            dot.style.top = Math.floor(i / cols) * (100 / rows) + '%';
+            grid.appendChild(dot);
+        }
+
+        document.addEventListener('mousemove', (e) => {
+            const dots = document.querySelectorAll('.dot');
+            dots.forEach(dot => {
+                const rect = dot.getBoundingClientRect();
+                const dx = e.clientX - rect.left;
+                const dy = e.clientY - rect.top;
+                const dist = Math.sqrt(dx*dx + dy*dy);
+                if (dist < 100) {
+                    dot.style.transform = `scale(${1 + (100-dist)/20})`;
+                    dot.style.background = '#ef4444';
+                } else {
+                    dot.style.transform = `scale(1)`;
+                    dot.style.background = '#e0e0e0';
+                }
+            });
+        });
+
+        function openModal(title, videoSrc) {
+            document.getElementById('modalTitle').textContent = title;
+            const video = document.getElementById('modalVideo');
+            const placeholder = document.getElementById('designPlaceholder');
+            if (videoSrc) {
+                video.src = videoSrc;
+                video.classList.remove('hidden');
+                placeholder.classList.add('hidden');
+            } else {
+                video.classList.add('hidden');
+                placeholder.classList.remove('hidden');
+            }
+            document.getElementById('videoModal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('videoModal').classList.add('hidden');
+            const video = document.getElementById('modalVideo');
+            video.pause();
+            video.src = "";
+        }
+    </script>
+</body>
+</html>
